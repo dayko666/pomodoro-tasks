@@ -1,0 +1,13 @@
+{
+  "name": "pomodoro_tasks",
+  "version": "1.0.0",
+  "description": "Pomodoro & Tasks",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "39.2.4"
+  },
+  "license": "MIT"
+}

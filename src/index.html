@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pomodoro Tasks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="window_controls">
+    <div id="window_title">Pomodoro Tasks</div>
+    <div id="window_buttons">
+      <button id="minimize_btn">‒</button>
+      <button id="close_btn">X</button>
+    </div>
+  </header>
+
+  <div id="timer_section">
+    <div id="timer_display">30:00</div>
+    <div id="timer_controls">
+      <button id="start_pause_btn" class="control_button">Start</button>
+      <button id="reset_btn" class="control_button">Reset</button>
+    </div>
+    <div id="completed_count">Pomodoros Completed: 0</div>
+  </div>
+  <div id="tasks_section">
+    <div id="add_task">
+      <input type="text" id="new_task_input" placeholder="New task..." />
+      <button id="add_task_btn" class="control_button">Add Task</button>
+    </div>
+    <ul id="tasks_list"></ul>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

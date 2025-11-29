@@ -1,0 +1,129 @@
+* {
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  opacity: 0;
+  background-color: #2b2b2b;
+  color: #e0e0e0;
+  font-family: sans-serif;
+  animation: fadeIn 0.6s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+#window_controls {
+  -webkit-app-region: drag;
+  background-color: #333;
+  color: #ddd;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+#window_title {
+  font-weight: bold;
+  user-select: none;
+}
+#window_buttons button {
+  -webkit-app-region: no-drag;
+  background: none;
+  border: none;
+  color: #ccc;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 8px;
+}
+#window_buttons button:hover {
+  background-color: #555;
+  color: #fff;
+}
+#close_btn:hover {
+  background-color: #c0392b; 
+  color: #fff;
+}
+
+#timer_section {
+  padding: 20px;
+  text-align: center;
+}
+#timer_display {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+#timer_controls button {
+  margin: 0 5px;
+}
+
+#completed_count {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.control_button {
+  background-color: #444;
+  border: none;
+  color: #fff;
+  padding: 5px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.control_button:hover {
+  background-color: #555;
+}
+
+#tasks_section {
+  padding: 0 20px 20px 20px;
+}
+#add_task {
+  margin-bottom: 10px;
+}
+#add_task input {
+  width: 70%;
+  background-color: #444;
+  border: 1px solid #555;
+  color: #fff;
+  padding: 5px;
+  border-radius: 4px;
+}
+#add_task input:focus {
+  outline: none;
+  border-color: #888;
+}
+#add_task button {
+  margin-left: 10px;
+}
+
+#tasks_list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#tasks_list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 0;
+  border-bottom: 1px solid #444;
+}
+.delete_btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 8px;
+  font-size: 16px;
+}
+.delete_btn:hover {
+  color: #fff;
+  background-color: #555;
+}
